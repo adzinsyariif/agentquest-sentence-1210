@@ -1,0 +1,1 @@
+Show a live check-in streak on every AgentQuest profile that earns the badge a new art tier after each unbroken week, so holders return daily to keep the streak alive and newcomers mint a badge to start their own streak.
